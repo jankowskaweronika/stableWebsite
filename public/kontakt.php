@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-const RECIPIENT_EMAIL = 'chomawerka@gmail.com';
+const RECIPIENT_EMAIL = 'kontakt@stajniazlotapodkowa.pl';
 const SENDER_EMAIL = 'kontakt@stajniazlotapodkowa.pl';
 const SITE_NAME = 'Stajnia Złota Podkowa';
 

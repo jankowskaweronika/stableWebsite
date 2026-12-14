@@ -40,7 +40,7 @@ export function initHeader() {
     }
   });
 
-  window.matchMedia('(min-width: 64rem)').addEventListener('change', (query) => {
+  window.matchMedia('(min-width: 80rem)').addEventListener('change', (query) => {
     if (query.matches) setOpen(false);
   });
 }

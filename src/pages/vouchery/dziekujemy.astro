@@ -1,0 +1,24 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getSettings } from '../../lib/content';
+
+const site = await getSettings();
+const page = await getEntry('voucherPage', 'page');
+if (!page) throw new Error('Missing "page" entry in src/content/voucher-page.yaml');
+const copy = page.data.thanks;
+---
+
+<BaseLayout title={copy.title} description={copy.description} noindex>
+  <section class="container-page grid min-h-[70vh] place-content-center pt-36 pb-24 text-center">
+    <p class="eyebrow">{copy.title}</p>
+    <h1 class="display mt-5 text-5xl sm:text-6xl">{copy.title}</h1>
+    <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mist">{copy.text}</p>
+    <p class="mx-auto mt-6 max-w-2xl text-mist">{copy.help}</p>
+    <p class="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-3">
+      <a href={`tel:${site.phone.number}`} class="link-gold">{site.phone.display}</a>
+      <a href={`mailto:${site.email}`} class="link-gold break-all">{site.email}</a>
+    </p>
+    <p class="mt-10"><a href="/vouchery/" class="btn-ghost">Wróć do voucherów</a></p>
+  </section>
+</BaseLayout>

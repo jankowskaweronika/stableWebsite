@@ -7,12 +7,21 @@ site:
   url: https://stajniazlotapodkowa.pl
   email: kontakt@stajniazlotapodkowa.pl
   phone:
-    number: "+48513097988"
-    display: "+48 513 097 988"
+    number: "+48513083507"
+    display: "+48 513 083 507"
   company:
-    legalName: Małgorzata Jankowska Firma Usługowo-Szkoleniowa
-    registeredAddress: ul. Kandydaty 40, 24-220 Niedrzwica Kościelna
-    nip: "7131505974"
+    legalName: Stadra spółka z ograniczoną odpowiedzialnością
+    shortName: Stadra sp. z o.o.
+    address:
+      streetAddress: al. Kompozytorów Polskich 7/84
+      postalCode: 20-848
+      addressLocality: Lublin
+      addressCountry: PL
+    nip: "7123522840"
+    krs: "0001282830"
+    regon: "546296667"
+    court: Sąd Rejonowy Lublin-Wschód w Lublinie z siedzibą w Świdniku, VI Wydział Gospodarczy Krajowego Rejestru Sądowego
+    shareCapital: 5000
   address:
     locality: Niedrzwica Kościelna
     street: ul. Kandydaty 40

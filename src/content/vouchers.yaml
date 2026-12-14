@@ -1,0 +1,50 @@
+- id: jazdy-konne
+  title: Jazdy konne
+  description: Podaruj lekcję jazdy konnej dopasowaną do umiejętności obdarowanej osoby. To prezent na pierwsze spotkanie z koniem lub doskonalenie jazdy.
+  details:
+    - Jazda indywidualna — instruktor prowadzi tylko jedną osobę
+    - Na zewnętrznym placu (nie mamy krytej hali)
+    - Dopasowana do poziomu jeźdźca, także dla osób, które nigdy nie jeździły
+    - Voucher imienny
+  price: null
+  paymentLink: null
+  image: zawody.jpeg
+  imageAlt: Jeźdźczyni na gniadym koniu na piaszczystym placu
+  order: 1
+- id: hipoterapia
+  title: Hipoterapia
+  description: Voucher na indywidualne zajęcia terapeutyczne z koniem. Przed zakupem skontaktuj się z nami, aby omówić potrzeby uczestnika.
+  details:
+    - Zajęcia dopasowane do możliwości uczestnika
+    - Termin ustalany indywidualnie
+    - Voucher imienny
+  price: null
+  paymentLink: null
+  image: agata.jpg
+  imageAlt: Jeźdźczyni na srokatym koniu na tle jesiennego lasu
+  order: 2
+- id: wyjazd-w-teren
+  title: Wyjazd w teren
+  description: Konna wyprawa przez okoliczne łąki i lasy dla osób od 12 lat, które samodzielnie jeżdżą stępem, kłusem i galopem.
+  details:
+    - Wyjazd z instruktorem w małej grupie
+    - Dla jeźdźców od 12 lat, samodzielnie jeżdżących stępem, kłusem i galopem
+    - Trasa i tempo dopasowane do umiejętności
+    - Voucher imienny
+  price: null
+  paymentLink: null
+  image: teren.jpeg
+  imageAlt: Dwoje jeźdźców na ściernisku na tle lasu
+  order: 3
+- id: bon-kwotowy
+  title: Bon kwotowy
+  description: Ty wybierasz kwotę, a obdarowana osoba decyduje, na co ją przeznaczy. Bon można wykorzystać na jazdy konne, wyjazdy w teren i hipoterapię z naszego cennika.
+  details:
+    - Dowolna kwota
+    - Na jazdy konne, wyjazdy w teren i hipoterapię
+    - Voucher imienny
+  price: null
+  paymentLink: null
+  image: pastwisko.jpeg
+  imageAlt: Klacze ze źrebięciem na zielonym pastwisku przy lesie
+  order: 4

@@ -19,7 +19,8 @@
     "astro": "~7.3.8",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
-    "vanilla-cookieconsent": "^3.3.0"
+    "vanilla-cookieconsent": "^3.3.0",
+    "yaml": "^2.9.1"
   },
   "engines": {
     "node": ">=22.12.0"

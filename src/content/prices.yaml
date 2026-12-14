@@ -9,6 +9,14 @@
     - name: Jazda indywidualna — 30 min
       price: 70
       unit: 30 min
+    - name: Karnet 5 jazd — 5 × 60 min
+      price: 550
+      unit: karnet
+      note: Ważny 2 miesiące od zakupu. Nieobecność na umówionej jeździe oznacza, że jazda się odbyła.
+    - name: Karnet 10 jazd — 10 × 60 min
+      price: 1000
+      unit: karnet
+      note: Ważny 3 miesiące od zakupu. Nieobecność na umówionej jeździe oznacza, że jazda się odbyła.
 - id: hipoterapia
   title: Hipoterapia
   order: 2
@@ -22,7 +30,7 @@
   items:
     - name: Wyjazd w teren
       price: 150
-      unit: 1,5–2 h
+      unit: 1,5 h
 - id: pensjonat
   title: Pensjonat dla koni
   order: 4

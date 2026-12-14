@@ -1,0 +1,57 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import VoucherCard from '../../components/VoucherCard.astro';
+import { getSettings } from '../../lib/content';
+
+const site = await getSettings();
+const page = await getEntry('voucherPage', 'page');
+if (!page) throw new Error('Missing "page" entry in src/content/voucher-page.yaml');
+const copy = page.data;
+const terms = await getEntry('legal', 'regulamin-voucherow');
+const salesEnabled = terms?.data.status === 'final';
+const vouchers = (await getCollection('vouchers')).sort((a, b) => a.data.order - b.data.order);
+const salesAvailable = salesEnabled && vouchers.some((voucher) => voucher.data.paymentLink);
+---
+
+<BaseLayout title={copy.title} description={copy.description}>
+  <PageHero eyebrow="Pomysł na prezent" title={copy.title} lead={copy.lead} />
+  <div class="container-page pb-24">
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {vouchers.map((voucher) => <VoucherCard voucher={voucher} salesEnabled={salesEnabled} pendingMessage={salesAvailable ? copy.unavailableMessage : copy.pendingMessage} />)}
+    </div>
+    <section aria-labelledby="jak-to-dziala" class="py-20 sm:py-24">
+      <SectionHeading id="jak-to-dziala" eyebrow="Od prezentu do spotkania" title="Jak to działa" />
+      <ol class="mt-10 grid gap-8 md:grid-cols-3">
+        {copy.steps.map((step, index) => (
+          <li class="border-t border-gold-500/30 pt-6">
+            <span class="font-display text-3xl text-gold-200 italic" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <h3 class="mt-3 font-display text-2xl">{step.title}</h3>
+            <p class="mt-3 leading-relaxed text-mist">{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <aside aria-label="Informacje o zakupie" class="space-y-4 rounded-lg border border-gold-500/30 bg-forest-950 p-6 text-mist sm:p-8">
+      <p>Sprzedawca: <a href="/dane-firmy/" class="link-gold">{site.company.shortName}</a></p>
+      <p>{copy.withdrawal}</p>
+      <p class="flex flex-wrap gap-x-6 gap-y-3">
+        <a href="/regulamin-voucherow/" class="link-gold">Regulamin voucherów</a>
+        <a href="/polityka-prywatnosci/" class="link-gold">Polityka prywatności</a>
+      </p>
+    </aside>
+    <section aria-labelledby="pytania" class="pt-20 sm:pt-24">
+      <SectionHeading id="pytania" eyebrow="Warto wiedzieć" title="Pytania o vouchery" />
+      <div class="mt-10 max-w-3xl divide-y divide-forest-700 border-y border-forest-700">
+        {copy.faq.map((item) => (
+          <details class="py-5">
+            <summary class="cursor-pointer text-lg text-cream">{item.question}</summary>
+            <p class="mt-4 leading-relaxed text-mist">{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

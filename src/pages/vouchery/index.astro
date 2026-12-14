@@ -10,7 +10,7 @@ const site = await getSettings();
 const page = await getEntry('voucherPage', 'page');
 if (!page) throw new Error('Missing "page" entry in src/content/voucher-page.yaml');
 const copy = page.data;
-const terms = await getEntry('legal', 'regulamin-voucherow');
+const terms = await getEntry('legal', 'regulamin');
 const salesEnabled = terms?.data.status === 'final';
 const vouchers = (await getCollection('vouchers')).sort((a, b) => a.data.order - b.data.order);
 const salesAvailable = salesEnabled && vouchers.some((voucher) => voucher.data.paymentLink);
@@ -38,7 +38,7 @@ const salesAvailable = salesEnabled && vouchers.some((voucher) => voucher.data.p
       <p>Sprzedawca: <a href="/dane-firmy/" class="link-gold">{site.company.shortName}</a></p>
       <p>{copy.withdrawal}</p>
       <p class="flex flex-wrap gap-x-6 gap-y-3">
-        <a href="/regulamin-voucherow/" class="link-gold">Regulamin voucherów</a>
+        <a href="/regulamin/" class="link-gold">Regulamin</a>
         <a href="/polityka-prywatnosci/" class="link-gold">Polityka prywatności</a>
       </p>
     </aside>

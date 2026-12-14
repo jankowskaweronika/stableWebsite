@@ -15,7 +15,6 @@ export function isCurrentPath(currentPath: string, href: string): boolean {
 }
 
 export const legalNavigation = [
-  { href: '/regulamin-stajni/', label: 'Regulamin lekcji' },
-  { href: '/regulamin-voucherow/', label: 'Regulamin voucherów' },
+  { href: '/regulamin/', label: 'Regulamin' },
   { href: '/polityka-prywatnosci/', label: 'Polityka prywatności' },
 ] as const;

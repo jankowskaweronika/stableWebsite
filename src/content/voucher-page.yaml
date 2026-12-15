@@ -1,12 +1,12 @@
 page:
   title: Vouchery podarunkowe
-  description: Podaruj jazdę konną, hipoterapię, wyjazd w teren lub bon kwotowy. Poznaj imienne vouchery Stajni Złota Podkowa.
-  lead: Podaruj bliskim spotkanie z końmi. Wybierz zajęcia lub bon kwotowy — termin zajęć ustalimy później z obdarowaną osobą.
+  description: Podaruj jazdę konną, wyjazd w teren lub hipoterapię. Poznaj imienne vouchery Stajni Złota Podkowa.
+  lead: Podaruj bliskim spotkanie z końmi. Wybierz zajęcia — termin zajęć ustalimy później z obdarowaną osobą.
   pendingMessage: Sprzedaż online ruszy wkrótce — zamów voucher telefonicznie lub przez formularz.
   unavailableMessage: Zamów ten voucher telefonicznie lub przez formularz.
   steps:
     - title: Wybierz i opłać voucher
-      text: Zapłacisz BLIK-iem, przez Przelewy24 lub kartą — płatności bezpiecznie obsługuje Stripe.
+      text: Zamów telefonicznie lub przez formularz i zapłać BLIK-iem albo przelewem. Wkrótce zapłacisz też online.
     - title: Odbierz prezent e-mailem
       text: W ciągu jednego dnia roboczego od zakupu wyślemy voucher w pliku PDF z unikalnym numerem. Możesz go też wydrukować.
     - title: Umów termin
@@ -18,7 +18,7 @@ page:
     - question: Co, jeśli nie zdążymy skorzystać z vouchera?
       answer: Jeśli do daty ważności nikt nie zgłosi się po rezerwację, voucher traci ważność. Przed upływem tej daty możesz raz przedłużyć ważność o 1 miesiąc za opłatą w wysokości 50% wartości niewykorzystanych usług.
     - question: Czy voucher jest imienny?
-      answer: Tak. Z vouchera korzysta osoba wpisana na nim przy zakupie. Osobę możemy bezpłatnie zmienić tylko przed pierwszą jazdą — po niej, także przy karnecie, zmiana nie jest możliwa.
+      answer: Tak. Z vouchera korzysta osoba wpisana na nim przy zakupie. Osobę możemy bezpłatnie zmienić tylko przed pierwszą jazdą — po niej zmiana nie jest możliwa.
     - question: Czy jedną jazdę można podzielić między kilka osób?
       answer: Nie, jedna jazda jest dla jednej osoby. Wyjątkowo jest to możliwe za zgodą instruktora — zapytaj o nią przy rezerwacji terminu.
     - question: Ile trwa jazda i kiedy przyjechać?

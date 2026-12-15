@@ -5,78 +5,48 @@ import { formatDate, getSettings } from '../lib/content';
 
 const site = await getSettings();
 const lastUpdated = new Date('2026-12-15');
-const privacyPhone = { number: '+48513083507', display: '+48 513 083 507' };
-
-const voucherRetention =
-  'do upływu terminu przedawnienia roszczeń z umowy (art. 118 Kodeksu cywilnego): roszczeń konsumenta — 6 lat, naszych roszczeń — 3 lata; termin kończy się z ostatnim dniem roku kalendarzowego';
-const injuryRetention =
-  'do upływu terminu przedawnienia roszczeń o naprawienie szkody na osobie (art. 442¹ Kodeksu cywilnego) — co do zasady 3 lata od dowiedzenia się o szkodzie, najdłużej 10 lat od zdarzenia, a u osoby niepełnoletniej nie krócej niż 2 lata od uzyskania przez nią pełnoletności';
 
 const processing = [
   {
-    purpose: 'Sprzedaż vouchera i jego wysłanie',
-    data: 'imię i nazwisko kupującego, e-mail lub telefon, imię i nazwisko uczestnika, rodzaj i numer vouchera, informacja o płatności',
-    basis: 'art. 6 ust. 1 lit. b RODO — zawarcie i wykonanie umowy; dane uczestnika, który nie jest kupującym — art. 6 ust. 1 lit. f RODO (uzasadniony interes: wykonanie usługi dla osoby wskazanej na voucherze)',
-    retention: voucherRetention,
-  },
-  {
-    purpose: 'Rezerwacja terminu i przeprowadzenie jazdy',
-    data: 'imię i nazwisko uczestnika, telefon, numer vouchera, terminy jazd',
-    basis: 'jak wyżej',
-    retention: 'jak wyżej',
-  },
-  {
-    purpose: 'Rejestr voucherów',
-    data: 'numer vouchera, imię i nazwisko uczestnika, dane kontaktowe kupującego, daty sprzedaży, ważności i wykorzystania',
-    basis: 'art. 6 ust. 1 lit. f RODO — uzasadniony interes: kontrola ważności voucherów i rozliczeń',
-    retention: 'jak wyżej',
-  },
-  {
-    purpose: 'Dane rodzica lub opiekuna niepełnoletniego uczestnika',
-    data: 'imię i nazwisko, telefon',
-    basis: 'art. 6 ust. 1 lit. f RODO — uzasadniony interes: kontakt w sprawie zajęć i w nagłym wypadku',
-    retention: 'jak przy sprzedaży vouchera',
-  },
-  {
-    purpose: 'Zdarzenia podczas zajęć (np. upadek, uraz)',
-    data: 'opis zdarzenia, dane uczestnika i świadków',
-    basis: 'art. 6 ust. 1 lit. f RODO, a w zakresie informacji o zdrowiu — art. 9 ust. 2 lit. f RODO (ustalenie, dochodzenie lub obrona roszczeń)',
-    retention: injuryRetention,
+    purpose: 'Jazdy, karnety i vouchery: sprzedaż, rezerwacja terminów, prowadzenie zajęć',
+    data: 'imię i nazwisko, telefon lub e-mail, imię i nazwisko uczestnika (u dziecka także rodzica lub opiekuna), numer vouchera lub karnetu, terminy jazd',
+    basis: 'umowa (art. 6 ust. 1 lit. b RODO); dane uczestnika lub rodzica, który nie jest stroną umowy — nasz uzasadniony interes, czyli wykonanie usługi (art. 6 ust. 1 lit. f RODO)',
+    retention: 'do 6 lat od końca roku, w którym zakończyła się usługa (przedawnienie roszczeń)',
   },
   {
     purpose: 'Hipoterapia',
-    data: 'informacja, że uczestnik korzysta z hipoterapii, oraz informacje o zdrowiu potrzebne do prowadzenia zajęć',
-    basis: 'art. 9 ust. 2 lit. a RODO — wyraźna zgoda uczestnika lub jego rodzica albo opiekuna, wyrażona przed pierwszymi zajęciami (np. wiadomością)',
-    retention: 'do zakończenia zajęć lub cofnięcia zgody, a w zakresie potrzebnym do obrony przed roszczeniami — jak wyżej',
+    data: 'informacje o zdrowiu potrzebne do bezpiecznego prowadzenia zajęć',
+    basis: 'wyraźna zgoda uczestnika albo rodzica lub opiekuna (art. 9 ust. 2 lit. a RODO)',
+    retention: 'do zakończenia zajęć lub cofnięcia zgody',
+  },
+  {
+    purpose: 'Wypadki podczas zajęć (np. upadek)',
+    data: 'opis zdarzenia, dane uczestnika i świadków',
+    basis: 'obrona przed roszczeniami (art. 6 ust. 1 lit. f i art. 9 ust. 2 lit. f RODO)',
+    retention: 'do przedawnienia roszczeń — zwykle 3 lata, najdłużej 10 lat od zdarzenia, a u dziecka co najmniej 2 lata od uzyskania pełnoletności',
+  },
+  {
+    purpose: 'Reklamacje, odstąpienie od umowy i zwroty',
+    data: 'dane ze zgłoszenia i dane potrzebne do zwrotu pieniędzy',
+    basis: 'obowiązek prawny (art. 6 ust. 1 lit. c RODO)',
+    retention: 'jak przy jazdach i voucherach',
   },
   {
     purpose: 'Faktury i księgowość',
-    data: 'dane z faktury i dowodów zapłaty',
-    basis: 'art. 6 ust. 1 lit. c RODO — obowiązek prawny wynikający z przepisów podatkowych i ustawy o rachunkowości',
-    retention: '5 lat od końca roku kalendarzowego, w którym upłynął termin płatności podatku, nie krócej niż wymaga ustawa o rachunkowości',
+    data: 'dane z faktury i potwierdzenia zapłaty',
+    basis: 'obowiązek prawny — przepisy podatkowe i o rachunkowości (art. 6 ust. 1 lit. c RODO)',
+    retention: '5 lat od końca roku, w którym minął termin płatności podatku',
   },
   {
-    purpose: 'Odstąpienie od umowy, reklamacje, zwroty',
-    data: 'dane podane w zgłoszeniu, numer vouchera, dane potrzebne do zwrotu płatności',
-    basis: 'art. 6 ust. 1 lit. c RODO — obowiązek prawny wynikający z ustawy o prawach konsumenta i Kodeksu cywilnego; po załatwieniu sprawy — art. 6 ust. 1 lit. f RODO (obrona przed roszczeniami)',
-    retention: 'do upływu terminu przedawnienia roszczeń',
-  },
-  {
-    purpose: 'Dochodzenie roszczeń i obrona przed nimi',
-    data: 'dane potrzebne do wykazania przebiegu umowy lub zdarzenia',
-    basis: 'art. 6 ust. 1 lit. f RODO — uzasadniony interes',
-    retention: 'do upływu terminu przedawnienia roszczeń',
-  },
-  {
-    purpose: 'Odpowiedzi na pytania i wiadomości (w tym z formularza kontaktowego)',
+    purpose: 'Odpowiedzi na wiadomości (telefon, e-mail, formularz)',
     data: 'dane podane w wiadomości',
-    basis: 'art. 6 ust. 1 lit. f RODO — uzasadniony interes: prowadzenie korespondencji; gdy wiadomość dotyczy zawarcia umowy — także art. 6 ust. 1 lit. b RODO',
-    retention: 'do zakończenia sprawy, nie dłużej niż 1 rok, chyba że wiadomość dotyczy zawarcia lub wykonania umowy — wtedy jak przy sprzedaży vouchera',
+    basis: 'nasz uzasadniony interes — prowadzenie korespondencji (art. 6 ust. 1 lit. f RODO)',
+    retention: 'do 1 roku od zakończenia sprawy, a jeśli dotyczy umowy — jak przy jazdach i voucherach',
   },
   {
-    purpose: 'Publikacja zdjęć i filmów z jazd',
+    purpose: 'Zdjęcia i filmy z jazd w naszych mediach',
     data: 'wizerunek',
-    basis: 'art. 6 ust. 1 lit. a RODO — zgoda wyrażona w „Zgodzie na wykorzystanie wizerunku”',
+    basis: 'zgoda (art. 6 ust. 1 lit. a RODO)',
     retention: 'do cofnięcia zgody',
   },
 ];
@@ -111,9 +81,8 @@ const cookies = [
       <p>
         W sprawach dotyczących danych osobowych możesz kontaktować się z nami e-mailowo:{' '}
         <a href={`mailto:${site.email}`}>{site.email}</a>, telefonicznie:{' '}
-        <a href={`tel:${privacyPhone.number}`} class="whitespace-nowrap">{privacyPhone.display}</a> lub listownie na adres podany powyżej.
+        <a href={`tel:${site.phone.number}`} class="whitespace-nowrap">{site.phone.display}</a> lub listownie na adres podany powyżej.
       </p>
-      <p>Nie wyznaczyliśmy inspektora ochrony danych, bo nie mamy takiego obowiązku.</p>
 
       <h2>2. Jakie dane, w jakim celu i na jakiej podstawie</h2>
       <p>Dane klientów stajni przetwarzamy w następujących celach:</p>
@@ -151,7 +120,7 @@ const cookies = [
         <li>
           <strong>Formularz kontaktowy</strong> — imię i nazwisko, e-mail lub numer telefonu, temat i treść wiadomości. Dane z formularza są
           wysyłane e-mailem z serwera naszego hostingu (OVH) na skrzynkę pocztową stajni i nie są zapisywane w żadnej bazie danych na stronie.
-          Cele, podstawy i okres przechowywania są takie jak przy odpowiedziach na pytania i wiadomości w tabeli powyżej. Tak samo traktujemy dane
+          Cele, podstawy i okres przechowywania są takie jak przy odpowiedziach na wiadomości w tabeli powyżej. Tak samo traktujemy dane
           przekazane nam telefonicznie i e-mailowo.
         </li>
         <li>
@@ -297,7 +266,7 @@ const cookies = [
       </ul>
       <p>
         Aby skorzystać ze swoich praw, napisz na adres <a href={`mailto:${site.email}`}>{site.email}</a> lub zadzwoń pod numer{' '}
-        <a href={`tel:${privacyPhone.number}`} class="whitespace-nowrap">{privacyPhone.display}</a>. Odpowiadamy w ciągu miesiąca.
+        <a href={`tel:${site.phone.number}`} class="whitespace-nowrap">{site.phone.display}</a>. Odpowiadamy w ciągu miesiąca.
       </p>
 
       <h2>11. Zautomatyzowane decyzje</h2>

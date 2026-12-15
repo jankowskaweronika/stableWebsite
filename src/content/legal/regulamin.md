@@ -133,14 +133,13 @@ Regulamin obejmuje jazdy konne, wyjazdy w teren, hipoterapię, karnety i voucher
 <tbody class="divide-y divide-forest-800 text-mist">
 <tr><th scope="row" class="px-4 py-3 font-normal text-cream">Jazda konna na placu, 60 min</th><td class="px-4 py-3">J</td></tr>
 <tr><th scope="row" class="px-4 py-3 font-normal text-cream">Voucher na 4 jazdy konne na placu, 4 × 60 min</th><td class="px-4 py-3">J</td></tr>
-<tr><th scope="row" class="px-4 py-3 font-normal text-cream">Wyjazd w teren (czas wyjazdu podany na voucherze)</th><td class="px-4 py-3">T</td></tr>
+<tr><th scope="row" class="px-4 py-3 font-normal text-cream">Wyjazd w teren, 1,5 h</th><td class="px-4 py-3">T</td></tr>
 <tr><th scope="row" class="px-4 py-3 font-normal text-cream">Voucher na 4 zajęcia hipoterapii, 4 × 30 min</th><td class="px-4 py-3">H</td></tr>
-<tr><th scope="row" class="px-4 py-3 font-normal text-cream">Voucher kwotowy – na jazdy konne, wyjazdy w teren i hipoterapię z cennika</th><td class="px-4 py-3">K</td></tr>
 </tbody>
 </table>
 </div>
 
-2. Ceny voucherów podaje cennik, a przed zakupem podajemy cenę także kupującemu. Cena vouchera nie zmienia się po zakupie, nawet jeśli później zmieni się cennik.
+2. Ceny voucherów podajemy na stronie <a href="/vouchery/">stajniazlotapodkowa.pl/vouchery/</a>, a przed zakupem podajemy cenę także kupującemu. Cena vouchera nie zmienia się po zakupie, nawet jeśli później zmieni się cennik.
 3. Voucher na konkretną usługę uprawnia wyłącznie do tej usługi. Nie można go zamienić na inną usługę, w szczególności nie można zmienić miejsca jazdy: vouchera na jazdę na placu nie można wykorzystać na wyjazd w teren, a vouchera na wyjazd w teren – na jazdę na placu (z wyjątkiem sytuacji z § 3 ust. 3).
 4. Nie sprzedajemy voucherów na urodziny, eventy ani inne wydarzenia grupowe. Takie wydarzenia ustalamy i rezerwujemy indywidualnie.
 
@@ -177,7 +176,7 @@ Voucher można kupić w zestawie z ozdobą wykonaną w druku 3D. Ozdoba jest oso
 
 ### § 16. Zwrot pieniędzy
 
-1. Karnetu ani vouchera nie można wymienić na gotówkę, a przy wykorzystaniu vouchera nie wydajemy reszty. Niewykorzystaną część vouchera kwotowego można wykorzystać na kolejne usługi do daty ważności.
+1. Karnetu ani vouchera nie można wymienić na gotówkę, a przy wykorzystaniu vouchera nie wydajemy reszty.
 2. Zwracamy pieniądze tylko w następujących przypadkach:
 
 - konsument odstąpi od umowy zawartej na odległość w ciągu 14 dni (§ 17),

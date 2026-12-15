@@ -34,15 +34,7 @@ const salesAvailable = salesEnabled && vouchers.some((voucher) => voucher.data.p
         ))}
       </ol>
     </section>
-    <aside aria-label="Informacje o zakupie" class="space-y-4 rounded-lg border border-gold-500/30 bg-forest-950 p-6 text-mist sm:p-8">
-      <p>Sprzedawca: <a href="/dane-firmy/" class="link-gold">{site.company.shortName}</a></p>
-      <p>{copy.withdrawal}</p>
-      <p class="flex flex-wrap gap-x-6 gap-y-3">
-        <a href="/regulamin/" class="link-gold">Regulamin</a>
-        <a href="/polityka-prywatnosci/" class="link-gold">Polityka prywatności</a>
-      </p>
-    </aside>
-    <section aria-labelledby="pytania" class="pt-20 sm:pt-24">
+    <section aria-labelledby="pytania">
       <SectionHeading id="pytania" eyebrow="Warto wiedzieć" title="Pytania o vouchery" />
       <div class="mt-10 max-w-3xl divide-y divide-forest-700 border-y border-forest-700">
         {copy.faq.map((item) => (
@@ -53,5 +45,13 @@ const salesAvailable = salesEnabled && vouchers.some((voucher) => voucher.data.p
         ))}
       </div>
     </section>
+    <aside aria-label="Informacje o zakupie" class="mt-16 space-y-4 rounded-lg border border-gold-500/30 bg-forest-950 p-6 text-mist sm:mt-20 sm:p-8">
+      <p>Sprzedawca: <a href="/dane-firmy/" class="link-gold">{site.company.shortName}</a></p>
+      <p>{copy.withdrawal}</p>
+      <p class="flex flex-wrap gap-x-6 gap-y-3">
+        <a href="/regulamin/" class="link-gold">Regulamin</a>
+        <a href="/polityka-prywatnosci/" class="link-gold">Polityka prywatności</a>
+      </p>
+    </aside>
   </div>
 </BaseLayout>

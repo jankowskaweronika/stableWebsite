@@ -1,0 +1,50 @@
+- id: jazda-konna
+  title: Jazda konna — 60 min
+  description: Podaruj lekcję jazdy konnej dopasowaną do umiejętności obdarowanej osoby. To prezent na pierwsze spotkanie z koniem lub doskonalenie jazdy.
+  details:
+    - Jazda indywidualna — instruktor prowadzi tylko jedną osobę
+    - Na zewnętrznym placu (nie mamy krytej hali)
+    - Dopasowana do poziomu jeźdźca, także dla osób, które nigdy nie jeździły
+    - Voucher imienny, ważny 6 miesięcy
+  price: 120
+  paymentLink: https://buy.stripe.com/00w8wObi93bP5mV7YFdwc03
+  image: zawody.jpeg
+  imageAlt: Jeźdźczyni na gniadym koniu na piaszczystym placu
+  order: 1
+- id: jazdy-konne-4
+  title: 4 jazdy konne — 4 × 60 min
+  description: Cztery lekcje jazdy konnej dla jednej osoby. Dobry prezent dla kogoś, kto chce naprawdę zacząć jeździć albo wrócić do siodła.
+  details:
+    - 4 jazdy indywidualne po 60 minut na placu
+    - Dopasowane do poziomu jeźdźca, także dla początkujących
+    - Voucher imienny, ważny 6 miesięcy
+  price: 460
+  paymentLink: https://buy.stripe.com/eVq6oG2LD7s52aJceVdwc02
+  image: pastwisko.jpeg
+  imageAlt: Klacze ze źrebięciem na zielonym pastwisku przy lesie
+  order: 2
+- id: wyjazd-w-teren
+  title: Wyjazd w teren — 1,5 h
+  description: Konna wyprawa przez okoliczne łąki i lasy dla osób od 12 lat, które samodzielnie jeżdżą stępem, kłusem i galopem.
+  details:
+    - Wyjazd z instruktorem w małej grupie
+    - Dla jeźdźców od 12 lat, samodzielnie jeżdżących stępem, kłusem i galopem
+    - Trasa i tempo dopasowane do umiejętności
+    - Voucher imienny, ważny 6 miesięcy
+  price: 150
+  paymentLink: https://buy.stripe.com/eVqeVc85X4fT16FceVdwc01
+  image: teren.jpeg
+  imageAlt: Dwoje jeźdźców na ściernisku na tle lasu
+  order: 3
+- id: hipoterapia-4
+  title: Hipoterapia — 4 × 30 min
+  description: Cztery indywidualne zajęcia terapeutyczne z koniem. Przed zakupem skontaktuj się z nami, aby omówić potrzeby uczestnika.
+  details:
+    - 4 zajęcia po 30 minut, dopasowane do możliwości uczestnika
+    - Termin ustalany indywidualnie
+    - Voucher imienny, ważny 6 miesięcy
+  price: 250
+  paymentLink: https://buy.stripe.com/9B64gy0DveUx4iRbaRdwc00
+  image: agata.jpg
+  imageAlt: Jeźdźczyni na srokatym koniu na tle jesiennego lasu
+  order: 4

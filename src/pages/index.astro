@@ -201,5 +201,14 @@ const achievements = await getHomeAchievements();
     </div>
   </section>
 
+  <section aria-labelledby="vouchery" class="border-y border-gold-500/20 bg-forest-950 py-16 sm:py-20">
+    <div class="container-page flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+      <SectionHeading id="vouchery" eyebrow={home.voucherCta.eyebrow} title={home.voucherCta.title}>
+        <p class="mt-5 max-w-2xl text-lg text-mist">{home.voucherCta.text}</p>
+      </SectionHeading>
+      <a href="/vouchery/" class="btn-gold reveal shrink-0 self-start lg:self-auto">{home.voucherCta.label}</a>
+    </div>
+  </section>
+
   <ContactCta />
 </BaseLayout>

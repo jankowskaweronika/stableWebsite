@@ -1,0 +1,38 @@
+page:
+  title: Vouchery podarunkowe
+  description: Podaruj jazdę konną, wyjazd w teren lub hipoterapię. Poznaj imienne vouchery Stajni Złota Podkowa.
+  lead: Podaruj bliskim spotkanie z końmi. Wybierz zajęcia — termin zajęć ustalimy później z obdarowaną osobą.
+  pendingMessage: Sprzedaż online ruszy wkrótce — zamów voucher telefonicznie lub przez formularz.
+  unavailableMessage: Zamów ten voucher telefonicznie lub przez formularz.
+  steps:
+    - title: Wybierz i opłać voucher
+      text: Zamów telefonicznie lub przez formularz i zapłać BLIK-iem albo przelewem. Wkrótce zapłacisz też online.
+    - title: Odbierz prezent e-mailem
+      text: W ciągu jednego dnia roboczego od zakupu wyślemy voucher w pliku PDF z unikalnym numerem. Możesz go też wydrukować.
+    - title: Umów termin
+      text: Zadzwoń lub napisz, podając numer vouchera, aby zarezerwować termin. Voucher jest ważny przez 6 miesięcy od zakupu.
+  withdrawal: Konsument, który kupił voucher na odległość (online, telefonicznie lub wiadomością), może odstąpić od umowy bez podania przyczyny w ciągu 14 dni od jej zawarcia, na zasadach opisanych w regulaminie (część IV i V).
+  faq:
+    - question: Jak długo voucher jest ważny?
+      answer: Voucher jest ważny przez 6 miesięcy od daty zakupu. Data ważności jest wpisana na voucherze.
+    - question: Co, jeśli nie zdążymy skorzystać z vouchera?
+      answer: Jeśli do daty ważności nikt nie zgłosi się po rezerwację, voucher traci ważność. Przed upływem tej daty możesz raz przedłużyć ważność o 1 miesiąc za opłatą w wysokości 50% wartości niewykorzystanych usług.
+    - question: Czy voucher jest imienny?
+      answer: Tak. Z vouchera korzysta osoba wpisana na nim przy zakupie. Osobę możemy bezpłatnie zmienić tylko przed pierwszą jazdą — po niej zmiana nie jest możliwa.
+    - question: Czy jedną jazdę można podzielić między kilka osób?
+      answer: Nie, jedna jazda jest dla jednej osoby. Wyjątkowo jest to możliwe za zgodą instruktora — zapytaj o nią przy rezerwacji terminu.
+    - question: Ile trwa jazda i kiedy przyjechać?
+      answer: Czas jazdy obejmuje przygotowanie konia i rozsiodłanie go po jeździe. Przyjedź co najmniej 10 minut wcześniej — konia można przygotowywać od chwili przyjazdu. Spóźnienie nie przesuwa jazdy, kończy się ona o zaplanowanej godzinie.
+    - question: Co trzeba ze sobą zabrać?
+      answer: Zapewniamy konia i cały sprzęt, w tym kask z atestem. Przyjedź w długich spodniach i pełnych butach. Zalecamy własną kamizelkę ochronną i własne ubezpieczenie NNW obejmujące jazdę konną.
+    - question: Czy można zmienić termin? Co w razie złej pogody?
+      answer: Termin możesz bezpłatnie odwołać lub przełożyć najpóźniej 24 godziny przed jazdą. Jeździmy wyłącznie na zewnątrz, więc pogoda może przesunąć termin — wtedy ustalimy nowy, a jeśli wypadnie po dacie ważności, voucher przedłużymy bezpłatnie.
+    - question: Czy voucher można wymienić na gotówkę?
+      answer: Voucherów nie wymieniamy na gotówkę. Nie ogranicza to prawa konsumenta do odstąpienia od umowy zgodnie z regulaminem.
+    - question: Co zrobić, jeśli voucher zaginie?
+      answer: Podaj nam numer vouchera, a ponownie wyślemy plik PDF e-mailem. Jeśli nie znasz numeru, skontaktuj się z nami, abyśmy mogli odszukać zakup.
+  thanks:
+    title: Dziękujemy
+    description: Potwierdzenie płatności za voucher Stajni Złota Podkowa i informacje o dostawie pliku PDF.
+    text: Dziękujemy za płatność. Voucher w pliku PDF z unikalnym numerem otrzymasz e-mailem w ciągu jednego dnia roboczego. Sprawdź również folder spam.
+    help: Jeśli voucher nie dotrze w ciągu jednego dnia roboczego, skontaktuj się z nami.

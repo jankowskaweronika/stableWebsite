@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import { getSettings } from '../lib/content';
+
+const site = await getSettings();
+const documents = await getCollection('legal');
+const companyDetails = [
+  { label: 'Pełna nazwa', value: site.company.legalName },
+  { label: 'Nazwa skrócona', value: site.company.shortName },
+  { label: 'Siedziba i adres', value: `${site.company.address.streetAddress}, ${site.company.address.postalCode} ${site.company.address.addressLocality}` },
+  { label: 'KRS', value: site.company.krs },
+  { label: 'NIP', value: site.company.nip },
+  { label: 'REGON', value: site.company.regon },
+  { label: 'Sąd rejestrowy', value: site.company.court },
+  { label: 'Kapitał zakładowy', value: new Intl.NumberFormat('pl-PL', { useGrouping: 'always' }).format(site.company.shareCapital) + ' zł' },
+];
+---
+
+<BaseLayout title="Dane firmy" description={`Dane rejestrowe ${site.company.shortName}, spółki prowadzącej stajnię, oraz kontakt i dokumenty prawne.`}>
+  <PageHero eyebrow="Informacje prawne" title="Dane firmy" lead={`Stajnię Złota Podkowa prowadzi ${site.company.shortName}`} />
+  <div class="container-page max-w-4xl space-y-16 pb-24">
+    <dl class="divide-y divide-forest-800 border-y border-gold-500/20">
+      {companyDetails.map((item) => (
+        <div class="grid gap-2 py-5 sm:grid-cols-[12rem_1fr] sm:gap-6">
+          <dt class="text-mist">{item.label}</dt>
+          <dd class="break-words text-cream">{item.value}</dd>
+        </div>
+      ))}
+    </dl>
+    <section aria-labelledby="kontakt-stajnia">
+      <SectionHeading id="kontakt-stajnia" eyebrow="Odwiedź nas" title="Adres stajni i kontakt" />
+      <address class="mt-6 space-y-3 text-lg text-mist not-italic">
+        <p>{site.address.street}, {site.address.postalCode} {site.address.locality}</p>
+        <p><a href={`tel:${site.phone.number}`} class="link-gold">{site.phone.display}</a></p>
+        <p><a href={`mailto:${site.email}`} class="link-gold break-all">{site.email}</a></p>
+      </address>
+    </section>
+    <section aria-labelledby="dokumenty">
+      <SectionHeading id="dokumenty" eyebrow="Informacje prawne" title="Dokumenty" />
+      <ul class="mt-6 space-y-4">
+        {documents.sort((a, b) => a.id.localeCompare(b.id)).map((document) => (
+          <li><a href={`/${document.id}/`} class="link-gold">{document.data.title}</a>{document.data.status === 'draft' && <span class="text-sm text-mist"> — dokument w przygotowaniu</span>}</li>
+        ))}
+        <li><a href="/polityka-prywatnosci/" class="link-gold">Polityka prywatności</a></li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

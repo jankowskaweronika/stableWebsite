@@ -1,0 +1,25 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import { formatDate, toIsoDate } from '../lib/content';
+
+export const getStaticPaths = (async () => {
+  const documents = await getCollection('legal');
+  return documents.map((document) => ({ params: { legal: document.id }, props: { document } }));
+}) satisfies GetStaticPaths;
+
+const { document } = Astro.props;
+const { Content } = await render(document);
+const isDraft = document.data.status === 'draft';
+---
+
+<BaseLayout title={document.data.title} description={document.data.description} noindex={isDraft}>
+  <PageHero eyebrow="Informacje prawne" title={document.data.title} lead={document.data.description} />
+  <article class="container-page max-w-3xl pb-24">
+    {isDraft && <p role="note" class="mb-8 rounded-lg border border-gold-500/50 bg-gold-500/10 p-5 text-gold-200">Dokument w przygotowaniu</p>}
+    <p class="mb-10 text-sm text-stone-muted">Ostatnia aktualizacja: <time datetime={toIsoDate(document.data.updated)}>{formatDate(document.data.updated)}</time></p>
+    <div class="prose-stable"><Content /></div>
+  </article>
+</BaseLayout>

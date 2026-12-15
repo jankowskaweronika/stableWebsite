@@ -113,9 +113,23 @@
     @apply relative;
   }
 
-  & li::before {
+  & ul > li::before {
     content: '';
     @apply absolute top-[0.7em] -left-[1.65rem] size-1.5 rotate-45 bg-gold-400;
+  }
+
+  & ol {
+    @apply list-decimal space-y-3 pl-7;
+  }
+
+  & li > ul,
+  & li > ol,
+  & li > p + p {
+    @apply mt-3;
+  }
+
+  & h4 {
+    @apply pt-3 font-display text-2xl text-cream;
   }
 
   & h2,

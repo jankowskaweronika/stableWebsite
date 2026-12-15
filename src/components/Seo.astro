@@ -34,6 +34,18 @@ const localBusiness = {
   '@id': `${site.url}/#stajnia`,
   name: site.name,
   description: site.description,
+  parentOrganization: {
+    '@type': 'Organization',
+    '@id': `${site.url}/#operator`,
+    name: site.company.shortName,
+    legalName: site.company.legalName,
+    taxID: site.company.nip,
+    address: { '@type': 'PostalAddress', ...site.company.address },
+    identifier: [
+      { '@type': 'PropertyValue', propertyID: 'KRS', value: site.company.krs },
+      { '@type': 'PropertyValue', propertyID: 'REGON', value: site.company.regon },
+    ],
+  },
   url: site.url,
   image: ogImageUrl,
   logo: new URL('/icon-512.png', Astro.site).href,

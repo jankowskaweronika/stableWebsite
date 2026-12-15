@@ -33,6 +33,11 @@ home:
           charakterem i pochodzeniem, a także odnoszą sukcesy na czempionatach i zawodach.
         image: bialka-show.jpeg
         imageAlt: Dwie zawodniczki z numerami startowymi prezentują ciemne konie na czempionacie
+  voucherCta:
+    eyebrow: Vouchery podarunkowe
+    title: Podaruj bliskim czas z końmi
+    text: Jazda konna, wyjazd w teren lub hipoterapia — imienny voucher na prezent, który zostawi miłe wspomnienia.
+    label: Zobacz vouchery
   gallery:
     - image: artemida.jpeg
       alt: Ciemnogniady koń z flo za zajęte miejsce prowadzony przez opiekunkę

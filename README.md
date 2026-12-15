@@ -36,20 +36,23 @@ Everything visible on the site comes from `src/content/` — components contain 
 
 | What                         | File                                   |
 | ---------------------------- | -------------------------------------- |
-| Site name, phone, address, e-mail, socials, company data for the privacy policy (`company`: legal name, registered address, NIP), map URLs | `src/content/settings.yaml` |
+| Site name, phone, address, e-mail, socials, Stadra company data (`company`: legalName, shortName, address, NIP, KRS, REGON, court, shareCapital), map URLs | `src/content/settings.yaml` |
 | Home page hero, "O nas" section, gallery teaser | `src/content/home.yaml` |
 | Price list (categories → items) | `src/content/prices.yaml` |
 | Offer cards + boarding / photo session details | `src/content/offers/*.md` |
 | News (one Markdown file per post) | `src/content/news/*.md` |
 | Horse profiles (one file per horse) | `src/content/horses/*.md` |
 | Achievements | `src/content/achievements.yaml` |
+| Gift vouchers (one entry per card) | `src/content/vouchers.yaml` |
+| Voucher page introduction, purchase steps, FAQ and thank-you text | `src/content/voucher-page.yaml` |
+| Stable and voucher terms | `src/content/legal/*.md` |
 
 Schemas live in `src/content.config.ts`; `npm run check` fails on invalid content.
 
 ### Conventions
 
 - **Address** — `settings.yaml` stores `street`, `locality`, `postalCode` and `postTown` separately; the site renders them as "ul. Kandydaty 40, Niedrzwica Kościelna" / "24-220 Niedrzwica Duża".
-- **Phone** — a single `phone` entry: `number` for the `tel:` link (`+48513097988`) and `display` for the visible text (`+48 513 097 988`).
+- **Phone** — a single `phone` entry: `number` for the `tel:` link (`+48513083507`) and `display` for the visible text (`+48 513 083 507`).
 - **Prices** — `price` is a number in PLN (e.g. `120`); leave it out to show "Cena ustalana indywidualnie". `unit` is shown after a slash (e.g. `unit: miesiąc` → "/ miesiąc"). A category can list `extras` — rendered as "Usługi dodatkowe (płatne osobno)".
 - **Horse `TODO` values** — a horse field set to `TODO` (e.g. `born`) renders as a visible "do uzupełnienia" marker; avoid leaving them before publishing.
 - **Images** — put photos in `src/assets/images/` and reference them by file name (`image: my-photo.jpg`), always with a descriptive Polish `alt`/`imageAlt`. Astro generates AVIF/WebP in several sizes. A missing file fails the build.
@@ -57,6 +60,24 @@ Schemas live in `src/content.config.ts`; `npm run check` fails on invalid conten
 - **Horses** — see [Adding a horse](#adding-a-horse) below.
 - **Achievements** — one list item per result in `achievements.yaml`: `id`, `date`, `horse`, `event`, `category`, `result`, optional `classNumber` (e.g. `V`), `title` (championship title shown as a gold badge, e.g. `Wiceczempionka klaczy`), `featured: true` (always shown on the home page, in addition to the 3 newest results), `scores` (groups with `group`, `total` and `items: [{ label, value }]`, shown under "Pokaż oceny sędziów"), `url` (the year's results page, shown as "Źródło: LZHK"), `protocolUrl` (PDF protocol) and `sourceLabel` (defaults to `LZHK`). Quote values that contain commas, e.g. `label: 'Głowa, szyja, kłoda'`.
 - The privacy policy text is in `src/pages/polityka-prywatnosci.astro` (it pulls the controller data from `settings.yaml`). Update it if you add new tools or cookies, and update the cookie list in `src/scripts/consent.ts` as well.
+
+### Company and legal documents
+
+The stable is operated by **Stadra sp. z o.o.** All company values come from `site.company` in `src/content/settings.yaml`: `legalName`, `shortName`, `address` (registered office, with `streetAddress`, `postalCode`, `addressLocality` and `addressCountry`), `nip`, `krs`, `regon`, `court` and `shareCapital` (number in PLN). They feed `/dane-firmy/`, the privacy policy, contact form, footer, voucher seller information and structured data. The stable's separate visitor address stays in `site.address`.
+
+The `legal` collection loads `src/content/legal/*.md`. Each file generates a root-level page (e.g. `regulamin.md` → `/regulamin/`). Front matter: `title`, `description`, `updated` (`YYYY-MM-DD`), `status` (`draft` or `final`). A draft remains accessible, shows “Dokument w przygotowaniu”, has `noindex` and is automatically excluded from the sitemap based on its front matter. Replace the placeholder body with the approved text, update the date and set `status: final` when ready. Markdown headings, ordered paragraphs and nested lists use the shared legal typography. The existing privacy policy remains in `src/pages/polityka-prywatnosci.astro`. When moving it into the legal collection, remove that `.astro` page to avoid a route conflict and generate legal-document link lists from the collection.
+
+### Voucher prices and Stripe Payment Links
+
+Edit `src/content/vouchers.yaml`. Each entry has a unique `id`, `title`, `description`, `details` (short list), `price` (number in PLN or `null`), optional `priceLabel`, `paymentLink` (live Stripe URL or `null`), optional `image` and `imageAlt`, and `order`. Images reference existing files in `src/assets/images/`.
+
+- Set `price: 100` to show a price. Optional `priceLabel: od 100 zł` overrides the formatted number; `priceLabel` is shown even with `price: null`; without a label, `price: null` hides the price.
+- Create a Stripe Payment Link for the matching voucher, with the same price and service details. For the amount voucher, enable the customer to choose the amount in Stripe. Configure BLIK, Przelewy24 and card payments in Stripe as applicable.
+- In Stripe, set the after-payment redirect (success URL) to **https://stajniazlotapodkowa.pl/vouchery/dziekujemy/**. Collect the customer's e-mail for delivery.
+- Paste the link into `paymentLink`. The schema accepts only HTTPS URLs on the exact host `buy.stripe.com` without `/test_`. “Kup voucher” appears only when the link is set and `src/content/legal/regulamin.md` has `status: final`; otherwise the card displays the phone/form ordering notice. The “sales coming soon” message appears only when no voucher can be bought (no links or the legal gate is closed). Leave all links null until the sales process is ready.
+- Rebuild and deploy after changing content. Payment Links are ordinary external navigation: no Stripe.js, embedded checkout or CSP changes are needed. The CSP's `form-action 'self'` applies to forms, not these links.
+
+The site does not verify payments or generate/send PDFs. The static thank-you page is informational and has `noindex`; use confirmed Stripe payments to issue each PDF with a unique number and e-mail it within one business day. Fulfilment is handled outside this site. Thank-you pages are excluded from the sitemap; legal drafts have `noindex` and are excluded from the sitemap until finalized.
 
 ### Adding a horse
 

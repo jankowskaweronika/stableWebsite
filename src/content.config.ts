@@ -23,7 +23,21 @@ const settings = defineCollection({
     url: z.url(),
     email: z.email(),
     phone: z.object({ number: z.string(), display: z.string() }),
-    company: z.object({ legalName: z.string(), registeredAddress: z.string(), nip: z.string() }),
+    company: z.object({
+      legalName: z.string(),
+      shortName: z.string(),
+      address: z.object({
+        streetAddress: z.string(),
+        postalCode: z.string(),
+        addressLocality: z.string(),
+        addressCountry: z.string(),
+      }),
+      nip: z.string(),
+      krs: z.string(),
+      regon: z.string(),
+      court: z.string(),
+      shareCapital: z.number().nonnegative(),
+    }),
     address: z.object({
       street: z.string(),
       locality: z.string(),
@@ -48,6 +62,7 @@ const home = defineCollection({
         z.object({ title: z.string(), description: z.string(), image: z.string(), imageAlt: z.string() }),
       ),
     }),
+    voucherCta: z.object({ eyebrow: z.string(), title: z.string(), text: z.string(), label: z.string() }),
     gallery: z.array(imageRef),
   }),
 });
@@ -136,4 +151,48 @@ const prices = defineCollection({
   }),
 });
 
-export const collections = { settings, home, offers, news, horses, achievements, prices };
+const legal = defineCollection({
+  loader: glob({ pattern: '*.md', base: 'src/content/legal' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    updated: z.coerce.date(),
+    status: z.enum(['draft', 'final']),
+  }),
+});
+
+const vouchers = defineCollection({
+  loader: file('src/content/vouchers.yaml'),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    details: z.array(z.string()),
+    price: z.number().nonnegative().nullable(),
+    priceLabel: z.string().optional(),
+    paymentLink: z.url().refine((value) => {
+      if (!URL.canParse(value)) return false;
+      const url = new URL(value);
+      return url.protocol === 'https:' && url.hostname === 'buy.stripe.com' && !value.includes('/test_');
+    }, 'Use a live HTTPS Payment Link on buy.stripe.com without /test_').nullable(),
+    image: z.string().optional(),
+    imageAlt: z.string().optional(),
+    order: z.number(),
+  }),
+});
+
+const voucherPage = defineCollection({
+  loader: file('src/content/voucher-page.yaml'),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    lead: z.string(),
+    pendingMessage: z.string(),
+    unavailableMessage: z.string(),
+    steps: z.array(z.object({ title: z.string(), text: z.string() })),
+    withdrawal: z.string(),
+    faq: z.array(z.object({ question: z.string(), answer: z.string() })),
+    thanks: z.object({ title: z.string(), description: z.string(), text: z.string(), help: z.string() }),
+  }),
+});
+
+export const collections = { settings, home, offers, news, horses, achievements, prices, legal, vouchers, voucherPage };

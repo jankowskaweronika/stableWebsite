@@ -1,7 +1,7 @@
 ---
 import Wordmark from './Wordmark.astro';
 import SocialLinks from './SocialLinks.astro';
-import { contactLink, mainNavigation } from '../lib/navigation';
+import { contactLink, legalNavigation, mainNavigation } from '../lib/navigation';
 import PostalAddress from './PostalAddress.astro';
 import { getSettings } from '../lib/content';
 
@@ -16,6 +16,7 @@ const year = new Date().getFullYear();
         <Wordmark name={site.name} size="footer" />
       </a>
       <p class="max-w-xs text-sm leading-relaxed text-mist">{site.tagline}</p>
+      <p class="text-sm leading-relaxed text-mist">Stajnię Złota Podkowa prowadzi <a href="/dane-firmy/" class="link-gold">{site.company.shortName}</a></p>
       <SocialLinks socials={site.socials} />
     </div>
 
@@ -49,10 +50,12 @@ const year = new Date().getFullYear();
   </div>
 
   <div class="border-t border-forest-800">
-    <div class="container-page flex flex-col gap-3 py-6 text-xs text-stone-muted sm:flex-row sm:items-center sm:justify-between">
+    <div class="container-page flex flex-col gap-3 py-6 text-xs text-stone-muted lg:flex-row lg:items-center lg:justify-between">
       <p>© {year} {site.name}. Wszelkie prawa zastrzeżone.</p>
       <ul class="flex flex-wrap gap-x-6 gap-y-2">
-        <li><a href="/polityka-prywatnosci/" class="transition hover:text-gold-200">Polityka prywatności</a></li>
+        {[{ href: '/vouchery/', label: 'Vouchery' }, ...legalNavigation, { href: '/dane-firmy/', label: 'Dane firmy' }].map((item) => (
+          <li><a href={item.href} class="transition hover:text-gold-200">{item.label}</a></li>
+        ))}
         <li>
           <button type="button" data-cc="show-preferencesModal" class="cursor-pointer transition hover:text-gold-200">
             Ustawienia cookies

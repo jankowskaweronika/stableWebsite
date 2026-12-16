@@ -8,6 +8,9 @@
     - Voucher imienny, ważny 6 miesięcy
   price: 120
   paymentLink: https://buy.stripe.com/00w8wObi93bP5mV7YFdwc03
+  promo:
+    price: 99
+    paymentLink: https://buy.stripe.com/8x23cu85XfYB8z73Ipdwc05
   image: zawody.jpeg
   imageAlt: Jeźdźczyni na gniadym koniu na piaszczystym placu
   order: 1
@@ -20,6 +23,9 @@
     - Voucher imienny, ważny 6 miesięcy
   price: 420
   paymentLink: https://buy.stripe.com/bJeeVc3PHfYBg1zgvbdwc04
+  promo:
+    price: 369
+    paymentLink: https://buy.stripe.com/9B66oG0DvbIl7v392Jdwc06
   image: pastwisko.jpeg
   imageAlt: Klacze ze źrebięciem na zielonym pastwisku przy lesie
   order: 2
@@ -33,6 +39,9 @@
     - Voucher imienny, ważny 6 miesięcy
   price: 150
   paymentLink: https://buy.stripe.com/eVqeVc85X4fT16FceVdwc01
+  promo:
+    price: 129
+    paymentLink: https://buy.stripe.com/28E7sK2LD6o1cPndiZdwc07
   image: teren.jpeg
   imageAlt: Dwoje jeźdźców na ściernisku na tle lasu
   order: 3
@@ -45,6 +54,9 @@
     - Voucher imienny, ważny 6 miesięcy
   price: 250
   paymentLink: https://buy.stripe.com/9B64gy0DveUx4iRbaRdwc00
+  promo:
+    price: 229
+    paymentLink: https://buy.stripe.com/7sYeVcfyp3bPaHfa6Ndwc08
   image: agata.jpg
   imageAlt: Jeźdźczyni na srokatym koniu na tle jesiennego lasu
   order: 4

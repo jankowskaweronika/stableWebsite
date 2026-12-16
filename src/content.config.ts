@@ -161,6 +161,12 @@ const legal = defineCollection({
   }),
 });
 
+const stripePaymentLink = z.url().refine((value) => {
+  if (!URL.canParse(value)) return false;
+  const url = new URL(value);
+  return url.protocol === 'https:' && url.hostname === 'buy.stripe.com' && !value.includes('/test_');
+}, 'Use a live HTTPS Payment Link on buy.stripe.com without /test_');
+
 const vouchers = defineCollection({
   loader: file('src/content/vouchers.yaml'),
   schema: z.object({
@@ -169,11 +175,12 @@ const vouchers = defineCollection({
     details: z.array(z.string()),
     price: z.number().nonnegative().nullable(),
     priceLabel: z.string().optional(),
-    paymentLink: z.url().refine((value) => {
-      if (!URL.canParse(value)) return false;
-      const url = new URL(value);
-      return url.protocol === 'https:' && url.hostname === 'buy.stripe.com' && !value.includes('/test_');
-    }, 'Use a live HTTPS Payment Link on buy.stripe.com without /test_').nullable(),
+    paymentLink: stripePaymentLink.nullable(),
+    promo: z.object({
+      price: z.number().positive(),
+      paymentLink: stripePaymentLink,
+      label: z.string().default('Cena świąteczna'),
+    }).optional(),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     order: z.number(),

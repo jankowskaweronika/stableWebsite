@@ -1,7 +1,7 @@
 ---
 title: Regulamin
 description: Zasady jazd konnych, karnetów i voucherów w Stajni Złota Podkowa.
-updated: 2026-12-15
+updated: 2026-12-16
 status: final
 ---
 Regulamin obejmuje jazdy konne, wyjazdy w teren, hipoterapię, karnety i vouchery (bony podarunkowe).
@@ -36,7 +36,7 @@ Regulamin obejmuje jazdy konne, wyjazdy w teren, hipoterapię, karnety i voucher
 2. **Kto prowadzi zajęcia.** Jazdy prowadzą instruktorzy rekreacji jazdy konnej. Hipoterapię prowadzi osoba z kwalifikacjami hipoterapeuty.
 3. **Jazdy indywidualne.** Jazda na placu jest indywidualna: instruktor prowadzi w tym czasie tylko jednego jeźdźca. Wyjazd w teren może odbywać się w małej grupie – jedzie wtedy kilka koni razem z instruktorem.
 4. **Dopasowanie do poziomu.** Jazda jest dostosowana do umiejętności jeźdźca. Instruktor dobiera konia, tempo i ćwiczenia (np. lonża, koń prowadzony w ręku, jazda samodzielna) po rozmowie z jeźdźcem na miejscu. Z jazd na placu mogą korzystać także osoby, które nigdy nie jeździły konno. Prośby o konkretnego konia postaramy się uwzględnić, ale nie możemy tego zagwarantować.
-5. **Czas jazdy.** Standardowa jazda na placu trwa 60 minut, chyba że przy rezerwacji ustalono inaczej. Czas jazdy liczy się od umówionej godziny i obejmuje przygotowanie konia do jazdy (czyszczenie, siodłanie, zakładanie ogłowia), jeśli nie zostało zrobione wcześniej, oraz rozsiodłanie konia po jeździe.
+5. **Czas jazdy.** Standardowa jazda na placu trwa 60 minut. Przy rezerwacji można też umówić jazdę 30-minutową – płaci się za nią jak za pojedynczą jazdę, według cennika. Na jazdy 30-minutowe nie sprzedajemy karnetów ani voucherów. Czas jazdy liczy się od umówionej godziny i obejmuje przygotowanie konia do jazdy (czyszczenie, siodłanie, zakładanie ogłowia), jeśli nie zostało zrobione wcześniej, oraz rozsiodłanie konia po jeździe.
 6. **Przyjazd.** Konia można zacząć przygotowywać od chwili przyjazdu, razem z instruktorem. Dlatego zalecamy przyjazd co najmniej 10 minut przed umówioną godziną – wtedy o tej godzinie koń jest gotowy i cały czas jazdy można przeznaczyć na jazdę.
 7. **Spóźnienie.** Prosimy się nie spóźniać. Spóźnienie nie przesuwa jazdy: jazda kończy się o zaplanowanej godzinie, bez obniżenia ceny, a z karnetu lub vouchera rozliczamy całą jazdę, bo po niej konie i instruktor mają kolejne zajęcia. Na wyjazd w teren grupa nie czeka na spóźnionych – jeśli jeździec nie zdąży wyjechać z grupą, jazdę uznaje się za odbytą.
 
@@ -115,7 +115,7 @@ Regulamin obejmuje jazdy konne, wyjazdy w teren, hipoterapię, karnety i voucher
 
 2. Karnet opłaca się z góry, przed pierwszą jazdą z karnetu, BLIK-iem albo przelewem.
 3. Karnet jest imienny – korzysta z niego jeden jeździec. Jednej jazdy nie można podzielić między kilka osób, chyba że instruktor wyrazi na to zgodę – trzeba o nią zapytać przy rezerwacji.
-4. Jazdy niewykorzystane w okresie ważności przepadają, z zastrzeżeniem § 5 ust. 5. Karnetu nie można wymienić na gotówkę; zwrot pieniędzy jest możliwy tylko w przypadkach opisanych w § 16.
+4. Jazdy niewykorzystane w okresie ważności przepadają, z zastrzeżeniem § 5 ust. 5. Karnetu nie można wymienić na gotówkę; zwrot pieniędzy jest możliwy tylko w przypadkach opisanych w § 15.
 5. Karnetów nie sprzedajemy w formie voucherów. Vouchery mają własne zasady, opisane w części IV.
 
 ## Część IV. Vouchery
@@ -163,42 +163,38 @@ Regulamin obejmuje jazdy konne, wyjazdy w teren, hipoterapię, karnety i voucher
 ### § 14. Ważność vouchera i przedłużenie
 
 1. Voucher jest ważny przez 6 miesięcy od dnia zakupu. Data ważności jest wpisana na voucherze. Dotyczy to także voucherów na kilka jazd – okresy ważności karnetów z § 10 nie mają do nich zastosowania.
-2. Z vouchera trzeba skorzystać przed upływem daty ważności. Jeśli do tego dnia nikt nie zgłosi się po rezerwację albo nie wykorzysta zarezerwowanego terminu, voucher traci ważność, a zapłacona cena nie podlega zwrotowi (z zastrzeżeniem § 16). Przy voucherze na kilka jazd dotyczy to każdej niewykorzystanej jazdy.
+2. Z vouchera trzeba skorzystać przed upływem daty ważności. Jeśli do tego dnia nikt nie zgłosi się po rezerwację albo nie wykorzysta zarezerwowanego terminu, voucher traci ważność, a zapłacona cena nie podlega zwrotowi (z zastrzeżeniem § 15). Przy voucherze na kilka jazd dotyczy to każdej niewykorzystanej jazdy.
 3. Termin po dacie ważności jest możliwy tylko wtedy, gdy uczestnik zgłosił się po rezerwację przed tą datą, a Spółka nie mogła zaproponować wcześniejszego terminu, albo gdy jazdę odwołała Spółka (§ 5 ust. 5).
 4. Na prośbę kupującego lub uczestnika złożoną przed upływem daty ważności przedłużamy ważność vouchera jednorazowo o 1 miesiąc. Opłata za przedłużenie wynosi 50% wartości usług, które pozostały do wykorzystania (przy voucherze na jedną usługę – 50% jego ceny; przy voucherze na kilka jazd – 50% ceny przypadającej na niewykorzystane jazdy), i trzeba ją wnieść przed upływem daty ważności. Przedłużenie potwierdzamy wiadomością, a na życzenie wystawiamy nowy voucher z nową datą ważności.
 5. Termin z vouchera rezerwuje się zgodnie z § 5 ust. 1, podając numer vouchera. Na jazdę prosimy zabrać voucher (wydruk albo PDF w telefonie).
 
-### § 15. Zestaw prezentowy z ozdobą
-
-Voucher można kupić w zestawie z ozdobą wykonaną w druku 3D. Ozdoba jest osobnym towarem, a jej cena jest podana osobno. Odpowiedzialność Spółki za zgodność ozdoby z umową i – przy zakupie na odległość – prawo odstąpienia od umowy co do ozdoby wynikają z ustawy o prawach konsumenta. Termin odstąpienia co do ozdoby wynosi 14 dni od jej otrzymania, a bezpośredni koszt jej odesłania ponosi konsument. Odstąpienie od umowy co do vouchera nie obejmuje automatycznie ozdoby i odwrotnie.
-
 ## Część V. Zwroty, odstąpienie, reklamacje
 
-### § 16. Zwrot pieniędzy
+### § 15. Zwrot pieniędzy
 
 1. Karnetu ani vouchera nie można wymienić na gotówkę, a przy wykorzystaniu vouchera nie wydajemy reszty.
 2. Zwracamy pieniądze tylko w następujących przypadkach:
 
-- konsument odstąpi od umowy zawartej na odległość w ciągu 14 dni (§ 17),
+- konsument odstąpi od umowy zawartej na odległość w ciągu 14 dni (§ 16),
 - Spółka nie może wykonać usługi w ogóle (np. zakończy działalność) – zwracamy całą cenę, a przy karnecie lub voucherze na kilka jazd część ceny za niewykorzystane jazdy, chyba że klient wybierze inną usługę o tej samej wartości,
 - opłata za jazdę odwołaną przez Spółkę (§ 5 ust. 5), jeśli klient wybierze zwrot,
-- uwzględnimy reklamację, a jedynym sposobem jej załatwienia będzie zwrot pieniędzy (§ 18),
+- uwzględnimy reklamację, a jedynym sposobem jej załatwienia będzie zwrot pieniędzy (§ 17),
 - w innych przypadkach, w których zwrot przewidują przepisy prawa.
 
 3. Pieniądze zwracamy niezwłocznie, nie później niż w ciągu 14 dni, tą samą metodą płatności, której użył klient, chyba że klient zgodzi się na inną metodę. Zwrot nie wiąże się dla klienta z żadnymi kosztami.
 
-### § 17. Odstąpienie od umowy zawartej na odległość
+### § 16. Odstąpienie od umowy zawartej na odległość
 
 1. Konsument, który kupił voucher lub karnet na odległość (telefonicznie, e-mailem, SMS-em, przez komunikator lub online), może odstąpić od umowy bez podawania przyczyny w ciągu 14 dni od dnia jej zawarcia.
 2. Prawo odstąpienia nie przysługuje przy zapisie na pojedynczą jazdę w określonym dniu i godzinie, bo jest to usługa sportowa i rekreacyjna z oznaczonym terminem świadczenia. Taką jazdę można odwołać zgodnie z § 5 ust. 2.
 3. Aby odstąpić od umowy, wystarczy przed upływem terminu wysłać oświadczenie, np. e-mailem na adres kontakt@stajniazlotapodkowa.pl albo listem na adres Spółki, podając numer vouchera lub rodzaj karnetu. Można skorzystać ze wzoru formularza odstąpienia (załącznik nr 1), ale nie jest to obowiązkowe. Potwierdzimy otrzymanie oświadczenia wiadomością.
 4. Prawo odstąpienia od umowy o voucher przysługuje kupującemu, także wtedy, gdy voucher jest wystawiony na inną osobę. Z chwilą odstąpienia voucher lub karnet traci ważność.
-5. Zwracamy całą zapłaconą kwotę niezwłocznie, nie później niż w ciągu 14 dni od otrzymania oświadczenia, zgodnie z § 16 ust. 3.
+5. Zwracamy całą zapłaconą kwotę niezwłocznie, nie później niż w ciągu 14 dni od otrzymania oświadczenia, zgodnie z § 15 ust. 3.
 6. Termin jazdy przypadający przed upływem 14 dni od zawarcia umowy rezerwujemy tylko wtedy, gdy konsument wcześniej wyśle nam e-mailem lub wiadomością żądanie: „Żądam rozpoczęcia usługi przed upływem terminu do odstąpienia od umowy i przyjmuję do wiadomości, że po pełnym wykonaniu usługi utracę prawo odstąpienia od umowy”.
 7. Jeśli konsument złożył takie żądanie, a potem odstąpi od umowy, płaci za jazdy odbyte do chwili odstąpienia proporcjonalnie, a pozostałą kwotę zwracamy. Jeśli usługa została w tym czasie wykonana w pełni (np. odbyła się jedyna jazda z vouchera), prawo odstąpienia nie przysługuje.
 8. Prawo odstąpienia bez podania przyczyny nie dotyczy voucherów i karnetów kupionych osobiście w stajni.
 
-### § 18. Reklamacje
+### § 17. Reklamacje
 
 1. Reklamację można złożyć osobiście w stajni, telefonicznie pod numerem +48 513 083 507, e-mailem na adres kontakt@stajniazlotapodkowa.pl albo listem na adres Spółki. Prosimy podać numer vouchera (jeśli dotyczy), opis problemu i oczekiwany sposób jego rozwiązania.
 2. Na reklamację odpowiadamy w ciągu 14 dni od jej otrzymania – na papierze albo e-mailem lub wiadomością, w sposób wskazany przez składającego. Jeśli nie odpowiemy w tym terminie, reklamację uważa się za uznaną.
@@ -206,18 +202,18 @@ Voucher można kupić w zestawie z ozdobą wykonaną w druku 3D. Ozdoba jest oso
 
 ## Część VI. Postanowienia końcowe
 
-### § 19. Odpowiedzialność
+### § 18. Odpowiedzialność
 
 1. Spółka prowadzi jazdy z należytą starannością: dba o przygotowanie i zdrowie koni, sprawność sprzętu i bezpieczną organizację zajęć.
 2. Spółka odpowiada za szkody na zasadach określonych w przepisach prawa. Ani regulamin, ani żadne oświadczenia nie wyłączają i nie ograniczają odpowiedzialności Spółki za szkody na osobie ani za szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa.
 3. Jeździec odpowiada na zasadach ogólnych za szkody wyrządzone z własnej winy, w szczególności wskutek nieprzestrzegania regulaminu lub poleceń instruktora. Za dzieci odpowiadają ich rodzice lub opiekunowie na zasadach określonych w przepisach prawa.
 
-### § 20. Dane osobowe i wizerunek
+### § 19. Dane osobowe i wizerunek
 
 1. Administratorem danych osobowych klientów, jeźdźców i uczestników jest Spółka. Zasady przetwarzania danych opisuje „Polityka prywatności”, dostępna w stajni i na stronie stajniazlotapodkowa.pl.
 2. Zdjęcia i filmy z udziałem jeźdźców publikujemy tylko na podstawie osobnej, dobrowolnej zgody na wykorzystanie wizerunku. Brak tej zgody nie wpływa na możliwość korzystania z usług.
 
-### § 21. Zmiany regulaminu i prawo właściwe
+### § 20. Zmiany regulaminu i prawo właściwe
 
 1. Spółka może zmienić regulamin z ważnych przyczyn, np. zmiany przepisów, oferty lub organizacji zajęć. Nową wersję publikujemy w stajni i na stronie stajniazlotapodkowa.pl co najmniej 14 dni przed jej wejściem w życie.
 2. Do karnetów i voucherów kupionych przed zmianą stosuje się regulamin w brzmieniu z dnia zakupu, chyba że nowa wersja jest korzystniejsza dla klienta.

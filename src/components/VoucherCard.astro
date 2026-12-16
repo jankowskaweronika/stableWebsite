@@ -21,19 +21,21 @@ const site = await getSettings();
     <h2 class="font-display text-3xl text-cream">{data.title}</h2>
     <p class="leading-relaxed text-mist">{data.description}</p>
     <ul class="space-y-2 border-l border-gold-500/40 pl-4 text-sm text-mist">{data.details.map((detail) => <li>{detail}</li>)}</ul>
-    {(data.priceLabel || data.price !== null) && <p class="font-display text-3xl text-gold-200">{data.priceLabel ?? (data.price !== null ? formatPrice(data.price) : '')}</p>}
-    <div class="mt-auto pt-3">
-      {salesEnabled && data.paymentLink ? (
-        <a href={data.paymentLink} class="btn-gold" aria-label={`Kup voucher: ${data.title}`}>Kup voucher</a>
-      ) : (
-        <div class="space-y-4 text-sm leading-relaxed text-mist">
-          <p>{pendingMessage}</p>
-          <p class="flex flex-wrap gap-x-5 gap-y-3">
-            <a href={`tel:${site.phone.number}`} class="link-gold whitespace-nowrap">{site.phone.display}</a>
-            <a href="/kontakt/" class="link-gold">Formularz kontaktowy</a>
-          </p>
-        </div>
-      )}
+    <div class="mt-auto flex flex-col gap-5 pt-3">
+      {(data.priceLabel || data.price !== null) && <p class="font-display text-3xl text-gold-200">{data.priceLabel ?? (data.price !== null ? formatPrice(data.price) : '')}</p>}
+      <div>
+        {salesEnabled && data.paymentLink ? (
+          <a href={data.paymentLink} class="btn-gold" aria-label={`Kup voucher: ${data.title}`}>Kup voucher</a>
+        ) : (
+          <div class="space-y-4 text-sm leading-relaxed text-mist">
+            <p>{pendingMessage}</p>
+            <p class="flex flex-wrap gap-x-5 gap-y-3">
+              <a href={`tel:${site.phone.number}`} class="link-gold whitespace-nowrap">{site.phone.display}</a>
+              <a href="/kontakt/" class="link-gold">Formularz kontaktowy</a>
+            </p>
+          </div>
+        )}
+      </div>
     </div>
   </div>
 </article>

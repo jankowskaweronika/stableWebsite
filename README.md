@@ -79,6 +79,21 @@ Edit `src/content/vouchers.yaml`. Each entry has a unique `id`, `title`, `descri
 
 The site does not verify payments or generate/send PDFs. The static thank-you page is informational and has `noindex`; use confirmed Stripe payments to issue each PDF with a unique number and e-mail it within one business day. Fulfilment is handled outside this site. Thank-you pages are excluded from the sitemap; legal drafts have `noindex` and are excluded from the sitemap until finalized.
 
+### Christmas voucher promo
+
+To enable a promo, add a `promo` block to each participating entry in `src/content/vouchers.yaml`, alongside its regular `price` and `paymentLink`:
+
+```yaml
+  promo:
+    price: 99
+    paymentLink: https://buy.stripe.com/REPLACE_WITH_LIVE_PROMO_LINK
+    label: Cena świąteczna
+```
+
+Replace the example link with a live Stripe Payment Link charging the promo price in PLN. `price` must be positive; `label` is optional and defaults to “Cena świąteczna”. The promo price overrides `priceLabel`, the regular numeric price appears struck through (omitted when `price` is `null`), and the buy button uses the promo link with the existing legal gate.
+
+To end the promo, delete the `promo` blocks. Regular prices, labels and payment links take effect again. Rebuild and deploy after enabling or ending a promo.
+
 ### Adding a horse
 
 1. Create `src/content/horses/<slug>.md` (lowercase, hyphens, e.g. `nowa-klacz.md`). The slug is internal only — horses have no separate pages.
